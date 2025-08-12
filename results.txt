@@ -1,0 +1,12 @@
+Run Date: 2025-08-13 00:45:49.415232
+Accuracy: 0.90
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.91      0.89      0.90       983
+           1       0.88      0.91      0.89       889
+
+    accuracy                           0.90      1872
+   macro avg       0.90      0.90      0.90      1872
+weighted avg       0.90      0.90      0.90      1872
