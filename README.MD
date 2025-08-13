@@ -4,7 +4,7 @@ This project uses the AirQualityUCI dataset to classify air quality levels using
 
 ## Folder Structure
 - `AirQualityUCI.csv`: Raw dataset
-- `air_quality_classifier.py`: Loads, cleans, and trains the model
+- `train_model_ai.py`: Loads, cleans, and trains the model / show the graph
 - `results_writer.py`: Saves accuracy and classification report
 - `results.txt`: Output file with model performance
 

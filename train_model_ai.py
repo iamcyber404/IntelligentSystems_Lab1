@@ -3,7 +3,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.metrics import accuracy_score, classification_report
 
-df = pd.read_csv(r"C:\Users\USER\Downloads\AirQualityUCI.csv", sep=';', decimal=',', encoding='latin1')
+df = pd.read_csv(r"C:\Users\USER\OneDrive\Documents\AirQualityProject\AirQualityUCI.csv", sep=';', decimal=',', encoding='latin1')
 df = df.dropna(axis=1, how='all')
 df = df.drop(columns=["Date", "Time"], errors='ignore')
 df = df.apply(pd.to_numeric, errors='coerce')
@@ -25,3 +25,14 @@ y_pred = clf.predict(X_test)
 accuracy = accuracy_score(y_test_cat, y_pred)
 print("Accuracy:", accuracy)
 print("Classification Report:\n", classification_report(y_test_cat, y_pred))
+
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+plt.figure(figsize=(8, 5))
+sns.histplot(y, bins=30, kde=True, color='skyblue')
+plt.title('Distribution of CO(GT)')
+plt.xlabel('CO Concentration')
+plt.ylabel('Frequency')
+plt.tight_layout()
+plt.show()
